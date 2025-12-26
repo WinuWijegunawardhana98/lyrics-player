@@ -15,5 +15,5 @@ Perfect for **screen recording reels**, personal projects, or learning Python ba
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/lyrics-player.git
+git clone https://github.com/WinuWijegunawardhana98/lyrics-player.git
 cd lyrics-player
